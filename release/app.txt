@@ -1,0 +1,10 @@
+id = SimpleRecorder
+name = 심플녹음
+name_en = Simple Recorder
+repo = chokr0078/simple-recorder
+date = 2027-01-01
+built = SimpleRecorder.exe
+file = SimpleRecorder.exe
+file = LICENSE.txt
+file = THIRD-PARTY.txt
+file = README.txt 읽어 주세요.md
